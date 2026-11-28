@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-13)
+## Unreleased (2026-11-28)
 
 <section class="issues">
 
@@ -24,6 +24,7 @@ This release closes the following issue:
 
 <details>
 
+-   [`87c6605`](https://github.com/stdlib-js/stdlib/commit/87c6605601574f323d4fba956221fa2cbd02d831) - **refactor:** update benchmark execution order in `benchmark/harness` [(#16959)](https://github.com/stdlib-js/stdlib/pull/16959) _(by Abdul Kaium, Athan Reines)_
 -   [`de93323`](https://github.com/stdlib-js/stdlib/commit/de93323eddec8a839dcb23302c39c25faf32d92c) - **style:** remove unused ESLint disable directive [(#16552)](https://github.com/stdlib-js/stdlib/pull/16552) _(by Pawan Hirumina, Athan Reines)_
 
 </details>
@@ -36,8 +37,9 @@ This release closes the following issue:
 
 ### Contributors
 
-A total of 2 people contributed to this release. Thank you to the following contributors:
+A total of 3 people contributed to this release. Thank you to the following contributors:
 
+-   Abdul Kaium
 -   Athan Reines
 -   Pawan Hirumina
 
